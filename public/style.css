@@ -1,0 +1,28 @@
+
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif}
+body{min-height:100vh;display:flex;flex-direction:column;color:#0b1f42;background:url('campus-bg.jpg') center/cover no-repeat fixed}
+header{background:linear-gradient(90deg,#002b6b,#0052b4 55%,#0077e6);color:#fff;padding:.85rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:3px solid #2b9aff;box-shadow:0 4px 18px rgba(0,43,107,.4)}
+.brand{display:flex;align-items:center;gap:14px}.crest-logo{width:58px;height:58px;object-fit:contain;border-radius:50%;background:#fff;padding:3px;border:2px solid #2b9aff}
+.brand-text h1{font-size:1.12rem}.brand-text span{font-size:.78rem;color:#9fd0ff;font-style:italic}
+nav a{color:#fff;text-decoration:none;margin-left:1.8rem;font-weight:600}nav a.active{color:#9fd0ff;border-bottom:2px solid #2b9aff}
+main{flex:1;max-width:920px;width:100%;margin:2.2rem auto;padding:0 1rem}
+.hero{text-align:center;color:#fff;margin-bottom:1.6rem;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.card{background:rgba(255,255,255,.97);border-radius:14px;border-top:5px solid #0077e6;box-shadow:0 12px 36px rgba(0,0,0,.35);padding:2.1rem}
+.card h3{color:#002b6b;font-size:1.4rem}.subtitle{color:#4b6a94;margin-bottom:1.4rem}
+.form-group{margin-bottom:1.2rem}.form-group label{display:block;font-weight:700;color:#002b6b;margin-bottom:.4rem}
+input,select{width:100%;padding:.78rem;border:1.5px solid #b6d4f7;border-radius:8px;background:#f9fcff;color:#0b1f42}
+#programmeDetails{background:#eaf4ff;border-left:4px solid #0077e6;padding:.85rem 1rem;border-radius:6px;margin-bottom:1.2rem;display:none}
+.payment-box{background:linear-gradient(135deg,#eaf4ff,#d8ebff);border:1.5px solid #2b9aff;padding:1.1rem;border-radius:10px;margin:1.4rem 0}
+.acct{font-size:1.15rem;font-weight:800;color:#004499;margin:.45rem 0}
+.terms{display:flex;gap:10px;margin:1rem 0 1.5rem;cursor:pointer}.terms input{width:18px;height:18px;accent-color:#0077e6}
+.btn{width:100%;padding:.95rem;background:linear-gradient(90deg,#002b6b,#0077e6);color:#fff;border:none;border-radius:8px;font-weight:700;cursor:pointer}
+.btn:disabled{background:#9bb5d4;cursor:not-allowed}
+#thankYouView{display:none;text-align:center;padding:3.2rem 1.5rem}
+footer{background:linear-gradient(90deg,#001c47,#003b8e,#002b6b);color:#dbeeff;padding:2.5rem 2rem 1rem;margin-top:auto;border-top:3px solid #2b9aff}
+.footer-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(159,208,255,.25)}
+footer h4{color:#9fd0ff;margin-bottom:.8rem}footer p,footer a{font-size:.9rem;color:#dbeeff;text-decoration:none;display:block;margin-bottom:.5rem}
+.footer-bottom{max-width:1100px;margin:1rem auto 0;text-align:center;font-size:.84rem;color:#9fd0ff}
+table{width:100%;border-collapse:collapse;margin-top:1rem;background:#fff}th,td{padding:.75rem;border:1px solid #d0e4fa;text-align:left;font-size:.9rem}th{background:#002b6b;color:#fff}
+.receipt{width:72px;height:72px;object-fit:cover;border-radius:6px;border:1.5px solid #0077e6}
+.badge{padding:4px 8px;border-radius:4px;font-weight:700}.pending{background:#fef3c7;color:#b45309}.approved{background:#dcfce7;color:#15803d}.rejected{background:#fee2e2;color:#b91c1c}
+@media(max-width:640px){header{justify-content:center;text-align:center}nav{margin-top:10px}.card{padding:1.4rem}}

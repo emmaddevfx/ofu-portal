@@ -1,0 +1,34 @@
+{
+  "applications": [
+    {
+      "id": 1797638244994,
+      "programme": "UTME",
+      "nin": "12345678901",
+      "email": "onwugbuforemmanuelnzubechukwu@gmail.com",
+      "proofPicture": "/uploads/1797638244990-699600484.jpg",
+      "regCode": "OFU-3K7B8N",
+      "status": "Approved",
+      "submittedAt": "2026-12-18T23:57:24.994Z"
+    },
+    {
+      "id": 1797638339686,
+      "programme": "UTME",
+      "nin": "12345678900",
+      "email": "onwugbuforemmanuel@gmail.com",
+      "proofPicture": "/uploads/1797638339651-351818077.png",
+      "regCode": "OFU-2BPMTV",
+      "status": "Approved",
+      "submittedAt": "2026-12-18T23:58:59.686Z"
+    },
+    {
+      "id": 1797638373922,
+      "programme": "HND",
+      "nin": "12345678902",
+      "email": "onwugbufornzubechukwu@gmail.com",
+      "proofPicture": "/uploads/1797638373914-863739799.jpg",
+      "regCode": "OFU-YF4NPR",
+      "status": "Approved",
+      "submittedAt": "2026-12-18T23:59:33.922Z"
+    }
+  ]
+}
