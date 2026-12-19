@@ -1,6 +1,6 @@
 
 const express=require('express'),multer=require('multer'),fs=require('fs'),path=require('path');
-const app=express(),PORT=process.env.PORT||3000,ADMIN_PASSWORD='Emmanuel@190';
+const app=express(),PORT=process.env.PORT||3000,ADMIN_PASSWORD=process.env.ADMIN_PASSWORD;
 const up=path.join(__dirname,'uploads');if(!fs.existsSync(up))fs.mkdirSync(up);
 app.use(express.json());app.use(express.urlencoded({extended:true}));
 app.use(express.static(path.join(__dirname,'public')));app.use('/uploads',express.static(up));
